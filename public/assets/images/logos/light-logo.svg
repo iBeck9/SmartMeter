@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="194px" height="42px" viewBox="0 0 194 42" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 3</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Small" transform="translate(-325, -243)">
+            <g id="Group-3" transform="translate(325.3725, 243.9835)">
+                <g id="Group-2" transform="translate(0, 0)">
+                    <polygon id="Path-2" fill="#F85413" points="16.72224 5.0300776e-29 3.18301043e-16 10.0867986 0 17.0957812 16.72224 7.07098643 33.6542503 17.0957812 33.6542503 10.0867986"></polygon>
+                    <polygon id="Path-3" fill="#1C75BB" points="16.9699354 11.1504508 2.26513455 19.5919123 2.26513455 31.05398 16.7657065 40.1324184 31.6747363 31.05398 31.6747363 20.0164508"></polygon>
+                    <g id="Group" transform="translate(13.6275, 18.0165)" fill="#FFFFFF">
+                        <circle id="Oval" cx="3.5" cy="3.5" r="3.5"></circle>
+                        <polygon id="Path-4" points="1.90348434 5 1 13.2992363 3.6206278 15.2967804 6 13.2992363 5.05261584 5"></polygon>
+                    </g>
+                </g>
+                <text id="InventoryApp" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="24" font-weight="400" letter-spacing="0.0615384" fill="#F2F2F2">
+                    <tspan x="43.6274503" y="30.0164508">InventoryApp</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>
